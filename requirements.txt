@@ -1,0 +1,8 @@
+Django>=5.0,<6.0
+Pillow>=10.0            # required for ImageField (whiskey/bottle photos)
+requests>=2.31          # scraper HTTP requests
+beautifulsoup4>=4.12    # scraper HTML parsing
+celery>=5.3             # scheduled scraping + price evaluation jobs
+redis>=5.0              # Celery broker (or swap for another broker of your choice)
+discord.py>=2.3         # Discord bot
+psycopg2-binary>=2.9    # Postgres driver, for production (SQLite needs nothing extra)
